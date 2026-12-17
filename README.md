@@ -57,3 +57,11 @@ Do not commit real logs, tokens, passwords, or other secrets. Authentication log
 ## AI assistance
 
 This project was built with AI assistance.
+
+## Demo output
+Sample run on a synthetic log:
+```
+IP           FAILED  OK  FLAGS
+192.0.2.1         5   1  BRUTE_FORCE,COMPROMISED
+192.0.2.2        10   0  PASSWORD_SPRAY
+```
